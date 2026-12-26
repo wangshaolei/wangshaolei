@@ -1,0 +1,6 @@
+.DS_Store
+*.png
+*.jpg
+*.webp
+preview/
+node_modules/

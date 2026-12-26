@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="444" viewBox="0 0 960 444" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="444" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="topBar" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="108" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.02"/>
+    </linearGradient>
+    <clipPath id="cardClip"><rect width="960" height="444" rx="18"/></clipPath>
+    <clipPath id="langClip"><rect x="44" y="368" width="872" height="12" rx="6"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="960" height="444" fill="url(#bg)"/>
+    <rect x="0" y="0" width="960" height="3" fill="url(#topBar)"/>
+
+    <!-- 顶栏标题 -->
+    <text x="28" y="34" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="12.5" font-weight="700" letter-spacing="1.2">CODE TELEMETRY  //  WHAT I&#39;VE BEEN SHIPPING</text>
+    <rect x="594" y="17" width="194" height="24" rx="12" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+    <text x="691" y="33" text-anchor="middle" fill="#0369A1" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10" font-weight="600">Public + Private · Anonymized</text>
+    <text x="932" y="33" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5">UTC+8 · 2026-12-26</text>
+
+    <!-- 左侧面板：提交分类 -->
+    <rect x="24" y="54" width="472" height="270" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="44" y="79" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">COMMIT BREAKDOWN · 435 SAMPLED</text>
+
+    <!-- 甜甜圈底环与扇区 -->
+    <circle cx="132" cy="192" r="72" fill="none" stroke="#E2E8F0" stroke-width="20"/>
+    <circle cx="132" cy="192" r="72" fill="none" stroke="#0284C7" stroke-width="20" stroke-linecap="butt" stroke-dasharray="116.60 335.79" stroke-dashoffset="0.00" transform="rotate(-90 132 192)"/>
+    <circle cx="132" cy="192" r="72" fill="none" stroke="#E11D48" stroke-width="20" stroke-linecap="butt" stroke-dasharray="57.32 395.07" stroke-dashoffset="-119.60" transform="rotate(-90 132 192)"/>
+    <circle cx="132" cy="192" r="72" fill="none" stroke="#9333EA" stroke-width="20" stroke-linecap="butt" stroke-dasharray="45.88 406.51" stroke-dashoffset="-179.92" transform="rotate(-90 132 192)"/>
+    <circle cx="132" cy="192" r="72" fill="none" stroke="#059669" stroke-width="20" stroke-linecap="butt" stroke-dasharray="37.56 414.83" stroke-dashoffset="-228.79" transform="rotate(-90 132 192)"/>
+    <circle cx="132" cy="192" r="72" fill="none" stroke="#D97706" stroke-width="20" stroke-linecap="butt" stroke-dasharray="83.32 369.07" stroke-dashoffset="-269.35" transform="rotate(-90 132 192)"/>
+    <circle cx="132" cy="192" r="72" fill="none" stroke="#4F46E5" stroke-width="20" stroke-linecap="butt" stroke-dasharray="93.72 358.67" stroke-dashoffset="-355.67" transform="rotate(-90 132 192)"/>
+    <text x="132" y="190" text-anchor="middle" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800">435</text>
+    <text x="132" y="210" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10" font-weight="600" letter-spacing="1.4">COMMITS</text>
+    <text x="132" y="303" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9.5">Conventional &amp; Semantic Mix</text>
+
+    <!-- 分类图例 -->
+    
+    <g>
+      <circle cx="256" cy="104" r="4.5" fill="#0284C7"/>
+      <text x="268" y="108" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Features</text>
+      <text x="366" y="108" fill="#64748B" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5">新功能</text>
+      <text x="448" y="108" text-anchor="end" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">26%</text>
+      <text x="478" y="108" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10">115</text>
+      <rect x="268" y="115" width="190" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="268" y="115" width="50.2" height="5" rx="2.5" fill="#0284C7"/>
+    </g>
+    <g>
+      <circle cx="256" cy="138" r="4.5" fill="#E11D48"/>
+      <text x="268" y="142" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Fixes</text>
+      <text x="366" y="142" fill="#64748B" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5">缺陷修复</text>
+      <text x="448" y="142" text-anchor="end" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">13%</text>
+      <text x="478" y="142" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10">58</text>
+      <rect x="268" y="149" width="190" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="268" y="149" width="25.3" height="5" rx="2.5" fill="#E11D48"/>
+    </g>
+    <g>
+      <circle cx="256" cy="172" r="4.5" fill="#9333EA"/>
+      <text x="268" y="176" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Refactor &amp; UI</text>
+      <text x="366" y="176" fill="#64748B" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5">架构体验</text>
+      <text x="448" y="176" text-anchor="end" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">11%</text>
+      <text x="478" y="176" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10">47</text>
+      <rect x="268" y="183" width="190" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="268" y="183" width="20.5" height="5" rx="2.5" fill="#9333EA"/>
+    </g>
+    <g>
+      <circle cx="256" cy="206" r="4.5" fill="#059669"/>
+      <text x="268" y="210" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Engineering</text>
+      <text x="366" y="210" fill="#64748B" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5">工程测试</text>
+      <text x="448" y="210" text-anchor="end" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">9%</text>
+      <text x="478" y="210" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10">39</text>
+      <rect x="268" y="217" width="190" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="268" y="217" width="17.0" height="5" rx="2.5" fill="#059669"/>
+    </g>
+    <g>
+      <circle cx="256" cy="240" r="4.5" fill="#D97706"/>
+      <text x="268" y="244" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Docs</text>
+      <text x="366" y="244" fill="#64748B" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5">文档调研</text>
+      <text x="448" y="244" text-anchor="end" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">19%</text>
+      <text x="478" y="244" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10">83</text>
+      <rect x="268" y="251" width="190" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="268" y="251" width="36.3" height="5" rx="2.5" fill="#D97706"/>
+    </g>
+    <g>
+      <circle cx="256" cy="274" r="4.5" fill="#4F46E5"/>
+      <text x="268" y="278" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600">Iteration</text>
+      <text x="366" y="278" fill="#64748B" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5">迭代演进</text>
+      <text x="448" y="278" text-anchor="end" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11.5" font-weight="700">21%</text>
+      <text x="478" y="278" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10">93</text>
+      <rect x="268" y="285" width="190" height="5" rx="2.5" fill="#E2E8F0"/>
+      <rect x="268" y="285" width="40.6" height="5" rx="2.5" fill="#4F46E5"/>
+    </g>
+
+    <!-- 右侧面板：活跃波形 & 编码时段 -->
+    <rect x="512" y="54" width="424" height="270" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="536" y="79" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">WEEKLY VELOCITY (16W)</text>
+    <text x="912" y="79" text-anchor="end" fill="#0284C7" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">207 in 30d</text>
+
+    <!-- 网格虚线 -->
+    <line x1="538" y1="108" x2="912" y2="108" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+    <line x1="538" y1="154" x2="912" y2="154" stroke="#E2E8F0" stroke-dasharray="3 4"/>
+    <line x1="538" y1="200" x2="912" y2="200" stroke="#E2E8F0"/>
+
+    <path d="M 538.0 196.0 C 542.2 196.0, 554.6 196.0, 562.9 196.0 C 571.2 196.0, 579.6 196.0, 587.9 196.0 C 596.2 196.0, 604.5 196.0, 612.8 196.0 C 621.1 196.0, 629.4 196.0, 637.7 196.0 C 646.0 196.0, 654.4 196.0, 662.7 196.0 C 671.0 196.0, 679.3 198.5, 687.6 196.0 C 695.9 193.5, 704.2 183.0, 712.5 181.1 C 720.8 179.3, 729.2 183.6, 737.5 184.9 C 745.8 186.1, 754.1 188.9, 762.4 188.6 C 770.7 188.3, 779.0 182.8, 787.3 183.0 C 795.6 183.2, 804.0 188.8, 812.3 189.8 C 820.6 190.8, 828.9 189.2, 837.2 189.2 C 845.5 189.2, 853.8 194.9, 862.1 189.8 C 870.4 184.8, 878.8 170.8, 887.1 158.9 C 895.4 146.9, 907.8 124.8, 912.0 118.0 L 912.0 200.0 L 538.0 200.0 Z" fill="url(#areaGrad)"/>
+    <path d="M 538.0 196.0 C 542.2 196.0, 554.6 196.0, 562.9 196.0 C 571.2 196.0, 579.6 196.0, 587.9 196.0 C 596.2 196.0, 604.5 196.0, 612.8 196.0 C 621.1 196.0, 629.4 196.0, 637.7 196.0 C 646.0 196.0, 654.4 196.0, 662.7 196.0 C 671.0 196.0, 679.3 198.5, 687.6 196.0 C 695.9 193.5, 704.2 183.0, 712.5 181.1 C 720.8 179.3, 729.2 183.6, 737.5 184.9 C 745.8 186.1, 754.1 188.9, 762.4 188.6 C 770.7 188.3, 779.0 182.8, 787.3 183.0 C 795.6 183.2, 804.0 188.8, 812.3 189.8 C 820.6 190.8, 828.9 189.2, 837.2 189.2 C 845.5 189.2, 853.8 194.9, 862.1 189.8 C 870.4 184.8, 878.8 170.8, 887.1 158.9 C 895.4 146.9, 907.8 124.8, 912.0 118.0" fill="none" stroke="#0284C7" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+    <!-- 峰值高亮 -->
+    <circle cx="912.0" cy="118.0" r="7" fill="#0284C7" fill-opacity="0.22"/>
+    <circle cx="912.0" cy="118.0" r="3.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="2"/>
+    <text x="912.0" y="108.0" text-anchor="end" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9.5" font-weight="700">PEAK 126</text>
+
+    <text x="538" y="214" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9">09-06</text>
+    <text x="725" y="214" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9">11-01</text>
+    <text x="912" y="214" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9">NOW</text>
+
+    <!-- 分隔线 -->
+    <line x1="536" y1="226" x2="912" y2="226" stroke="#E2E8F0"/>
+    <text x="536" y="246" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">CODING RHYTHM (UTC+8)</text>
+    <text x="912" y="246" text-anchor="end" fill="#0284C7" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10" font-weight="600">Peak: Afternoon</text>
+    
+    <g>
+      <text x="536" y="268" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="500">Morning</text>
+      <text x="614" y="268" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9.5">06-12</text>
+      <rect x="656" y="260" width="200" height="6.5" rx="3.25" fill="#E2E8F0"/>
+      <rect x="656" y="260" width="51.5" height="6.5" rx="3.25" fill="#D97706" opacity="0.78"/>
+      <text x="912" y="268" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">26%</text>
+    </g>
+    <g>
+      <text x="536" y="283" fill="#0F172A" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">Afternoon</text>
+      <text x="614" y="283" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9.5">12-18</text>
+      <rect x="656" y="275" width="200" height="6.5" rx="3.25" fill="#E2E8F0"/>
+      <rect x="656" y="275" width="100.7" height="6.5" rx="3.25" fill="#0284C7" opacity="1"/>
+      <text x="912" y="283" text-anchor="end" fill="#0284C7" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="700">50%</text>
+    </g>
+    <g>
+      <text x="536" y="298" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="500">Evening</text>
+      <text x="614" y="298" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9.5">18-24</text>
+      <rect x="656" y="290" width="200" height="6.5" rx="3.25" fill="#E2E8F0"/>
+      <rect x="656" y="290" width="47.8" height="6.5" rx="3.25" fill="#9333EA" opacity="0.78"/>
+      <text x="912" y="298" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">24%</text>
+    </g>
+    <g>
+      <text x="536" y="313" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="500">Late Night</text>
+      <text x="614" y="313" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="9.5">00-06</text>
+      <rect x="656" y="305" width="200" height="6.5" rx="3.25" fill="#E2E8F0"/>
+      <rect x="656" y="305" width="0.0" height="6.5" rx="3.25" fill="#4F46E5" opacity="0.78"/>
+      <text x="912" y="313" text-anchor="end" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600">0%</text>
+    </g>
+
+    <!-- 底部语言光谱 -->
+    <rect x="24" y="338" width="912" height="90" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="44" y="359" fill="#475569" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1">LANGUAGE SPECTRUM  ·  ALL ORIGINAL REPOS</text>
+    <text x="916" y="359" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="10">~12.6 MB source code</text>
+    <rect x="44" y="368" width="872" height="12" rx="6" fill="#E2E8F0"/>
+    <g clip-path="url(#langClip)"><rect x="44.0" y="368" width="235.0" height="12" fill="#0D9488"/><rect x="279.0" y="368" width="206.2" height="12" fill="#E11D48"/><rect x="485.1" y="368" width="111.8" height="12" fill="#0284C7"/><rect x="596.9" y="368" width="110.3" height="12" fill="#7C3AED"/><rect x="707.2" y="368" width="85.7" height="12" fill="#CA8A04"/><rect x="792.9" y="368" width="50.1" height="12" fill="#DB2777"/><rect x="843.0" y="368" width="73.0" height="12" fill="#94A3B8"/></g>
+    
+    <g>
+      <circle cx="48" cy="396.5" r="4" fill="#0D9488"/>
+      <text x="59" y="400" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Dart</text>
+      <text x="210" y="400" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11">26.9%</text>
+    </g>
+    <g>
+      <circle cx="272" cy="396.5" r="4" fill="#E11D48"/>
+      <text x="283" y="400" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">HTML</text>
+      <text x="434" y="400" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11">23.6%</text>
+    </g>
+    <g>
+      <circle cx="496" cy="396.5" r="4" fill="#0284C7"/>
+      <text x="507" y="400" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">TypeScript</text>
+      <text x="658" y="400" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11">12.8%</text>
+    </g>
+    <g>
+      <circle cx="720" cy="396.5" r="4" fill="#7C3AED"/>
+      <text x="731" y="400" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Kotlin</text>
+      <text x="882" y="400" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11">12.7%</text>
+    </g>
+    <g>
+      <circle cx="48" cy="415.5" r="4" fill="#CA8A04"/>
+      <text x="59" y="419" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">JavaScript</text>
+      <text x="210" y="419" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11">9.8%</text>
+    </g>
+    <g>
+      <circle cx="272" cy="415.5" r="4" fill="#DB2777"/>
+      <text x="283" y="419" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">CSS</text>
+      <text x="434" y="419" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11">5.7%</text>
+    </g>
+    <g>
+      <circle cx="496" cy="415.5" r="4" fill="#94A3B8"/>
+      <text x="507" y="419" fill="#0F172A" font-family="'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Other</text>
+      <text x="658" y="419" text-anchor="end" fill="#64748B" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, Menlo, monospace" font-size="11">8.4%</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="959" height="443" rx="17.5" stroke="#CBD5E1" stroke-width="1"/>
+</svg>
